@@ -1,0 +1,7 @@
+# Glasses vs No Glasses - CNN Project Dependencies
+# Install with: pip install -r requirements.txt
+
+tensorflow>=2.10.0    # Deep learning framework (includes Keras)
+opencv-python>=4.8.0  # For webcam and image processing
+numpy>=1.24.0         # Numerical operations
+pillow>=10.0.0        # Image loading support
